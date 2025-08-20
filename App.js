@@ -134,7 +134,7 @@ export default function App() {
 
       {page === "thankyou" && (
         <div className="form-box">
-          <h1>Thank you 🎉</h1>
+          <h1>Thank you </h1>
         </div>
       )}
     </div>
